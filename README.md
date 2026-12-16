@@ -49,20 +49,7 @@ A task management app that helps users organize their daily work and track their
 | Architecture | Clean Architecture |
 | Version control | Git, GitHub |
 
-## Architecture
-
-The project follows **Clean Architecture**, separating the code into layers so it stays testable and easy to maintain:
-
-```
-lib/
-├── core/            # Shared utilities, constants, DI setup
-├── data/            # Data sources, models, repository implementations
-├── domain/          # Entities, repository contracts, use cases
-└── presentation/    # Screens, widgets, providers
-```
-
-<!-- TODO: adjust the folder names above to match your actual lib/ structure -->
-
+ 
 
 ## 👩‍💻 Author
 
